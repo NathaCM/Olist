@@ -1,4 +1,4 @@
---quantidade ded pedidos por status
+--quantidade de pedidos por status
 SELECT order_status, COUNT(*) qtd_pedidos
 FROM orders
 GROUP BY order_status
