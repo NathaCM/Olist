@@ -104,6 +104,8 @@ O arquivo `Dashboard_Vendas_e_Satisfação.pbix` possui duas páginas:
 - Gráfico de colunas da **distribuição de notas** de avaliação.
 - Gráfico de colunas do **atraso médio (dias) por nota**.
 
+  ![Visão Geral Vendas](Dashboard/Visao Geral Vendas.png)
+
 ---
 
 ## ⚠️ Limitações e pontos de atenção
