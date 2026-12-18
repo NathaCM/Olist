@@ -51,7 +51,7 @@ A Olist é um marketplace brasileiro que conecta pequenos lojistas a grandes can
 ├── sql/
 │   ├── analise.sql                # Pedidos entregues por mês (com calendário completo)
 │   └── vendas.sql                # Faturamento e variação % mês a mês
-|   └──satisfacao.sql
+|   └──satisfacao.sql            
 |   └──logistica.sql
 ├── outputs/                       # Tabelas analíticas consumidas pelo Power BI
 │   ├── vendas_mensais.csv
@@ -104,9 +104,8 @@ O arquivo `Dashboard_Vendas_e_Satisfação.pbix` possui duas páginas:
 - Gráfico de colunas da **distribuição de notas** de avaliação.
 - Gráfico de colunas do **atraso médio (dias) por nota**.
 
-> 📸 *Sugestão: adicione capturas de tela em `docs/img/` e referencie-as aqui:*
-> `![Visão Geral Vendas](docs/img/pagina_vendas.png)`
-> `![Logística e Satisfação](docs/img/pagina_logistica.png)`
+> `![Visão Geral Vendas](Dashboard/Visão Geral Vendas)`
+> `![Logística e Satisfação](Dashboard/Satisfação Cliente.png)`
 
 ---
 
@@ -140,8 +139,8 @@ O arquivo `Dashboard_Vendas_e_Satisfação.pbix` possui duas páginas:
 **Nathã Carneiro Morais**
 Analista de Dados
 
-[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/seu-usuario](https://www.linkedin.com/in/nath%C3%A3carneiromorais/))
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)]([https://github.com/seu-usuario](https://github.com/NathaCM))
+[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nath%C3%A3carneiromorais/))
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/NathaCM))
 
 ---
 
