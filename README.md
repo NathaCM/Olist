@@ -104,10 +104,6 @@ O arquivo `Dashboard_Vendas_e_Satisfação.pbix` possui duas páginas:
 - Gráfico de colunas da **distribuição de notas** de avaliação.
 - Gráfico de colunas do **atraso médio (dias) por nota**.
 
-> '![Visão Geral Vendas](Dashboard/VisãoGeralVendas)`
-
-> '![Logística e Satisfação](Dashboard/SatisfaçãoClientes.png)`
-
 ---
 
 ## ⚠️ Limitações e pontos de atenção
@@ -121,8 +117,6 @@ O arquivo `Dashboard_Vendas_e_Satisfação.pbix` possui duas páginas:
 - **Reprodutibilidade das tabelas de logística e satisfação:** os CSVs `Logistica_estados`, `avaliacoes_clientes`, `atraso_por_nota` e `media_atrasos` são resultados de consultas que devem ser versionadas em `sql/` para fechar o ciclo de reprodutibilidade.
 
 ---
-
-
 
 ## 🛠 Stack e competências demonstradas
 
