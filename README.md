@@ -137,11 +137,11 @@ O arquivo `Dashboard_Vendas_e_Satisfação.pbix` possui duas páginas:
 
 ## 👤 Autor
 
-**Seu Nome**
+**Nathã Carneiro Morais**
 Analista de Dados
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/seu-usuario)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/seu-usuario)
+[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/seu-usuario](https://www.linkedin.com/in/nath%C3%A3carneiromorais/))
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)]([https://github.com/seu-usuario](https://github.com/NathaCM))
 
 ---
 
