@@ -96,15 +96,13 @@ O arquivo `Dashboard_Vendas_e_Satisfação.pbix` possui duas páginas:
 - Gráfico de linha do **faturamento mensal** (hierarquia Ano → Mês).
 - Gráfico de colunas de **pedidos entregues por mês**.
 - Cartões com KPIs consolidados.
-- **Segmentação (slicer)** por ano e mês.
+- **Segmentação** por ano e mês.
 
 ### 2️⃣ Logística e Satisfação
 - Cartões com o **volume e o atraso médio** de entregas.
 - Gráfico de colunas do **% de atraso por estado**.
 - Gráfico de colunas da **distribuição de notas** de avaliação.
 - Gráfico de colunas do **atraso médio (dias) por nota**.
-
-  ![Visão Geral Vendas](Dashboard/Visao Geral Vendas.png)
 
 ---
 
